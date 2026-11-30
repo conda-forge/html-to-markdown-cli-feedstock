@@ -1,5 +1,5 @@
 context:
-  version: "3.23.5"
+  version: "3.24.0"
 
 package:
   name: html-to-markdown-cli
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/xberg-io/html-to-markdown/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 3dfaf3c403a8b7d5707145d2ada4d62c0892c980acbf9eed09d51e59fc3004b7
+  sha256: b187900d479d4458783c001c2bec6dc1356c0192a9cb8515373e958c9184119d
 
 build:
   number: 0
